@@ -1,0 +1,247 @@
+@charset "utf-8";
+
+/*@rest*/
+* {
+  margin: 0;
+  padding: 0;
+}
+
+img {
+  max-width: 100%;
+  vertical-align: middle;
+  align-content: center;
+}
+
+a {
+  color: #5c3919;
+  text-decoration: none;
+  transition: 0.5s;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+body {
+    display: block;
+  font-family:'Trebuchet MS''Noto Sans JP';
+  color: #53412e;
+  font-size: 1.2rem;
+  background-color: #d1b65a;
+    background-image: url("https://www.transparenttextures.com/patterns/fresh-snow.png");
+   line-height: 2.7rem;
+    margin:0;
+    padding:0;
+}
+/*slideshow*/
+.bx-controls{
+    display: none;
+}
+.bx-wrapper {
+  margin: 0 !important;
+  -moz-box-shadow: none !important;
+  -webkit-box-shadow: none !important;
+  box-shadow: none !important;
+  border: none !important;
+  background: none !important;
+}
+.bxslider img{
+  width: 100% !important;
+  height: auto !important;
+}
+/*end slideshow*/
+.gNav {
+  position: sticky;
+  top: 0;
+  z-index: 90;
+    overflow: hidden;
+}
+.gNav ul {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 0.8rem;
+}
+.gNav ul a {
+  width: 100%;
+  background-color: #53412e;
+  opacity: 0.9;
+    font-family: Trebuchet MS;
+  font-size: 1.7vw;
+  font-weight: 400;
+  color: #fff;
+  padding: 8px 5.99vw;
+  text-decoration: none;
+ overflow: hidden;
+}
+
+.gNav ul a:hover {
+  background-color: #39465d;
+  opacity: 0.8;
+  color: #fff;
+  font-weight: 800;
+}
+.gNav ul li a span.en {
+    display: none;
+}
+.gNav ul li a:hover span.en {
+    display: inline;
+}
+.gNav ul li a:hover span.de {
+    display: none;
+}
+/*    FOODを出したい*/
+.Speise {
+  margin: 0 auto;
+  font-size: 1.3rem;
+  text-align: left;
+  font-weight: 400;
+  color: #53412e;
+    padding:1.5rem;
+}
+h2 {
+  width:8rem;
+    font-size: 1.5rem;
+     margin: 2rem auto;
+    font-family: Trebuchet MS;
+  text-align: center;
+    border-left: 0.7em solid #39465d;
+    border-right: 0.7em solid #39465d;      
+    border-radius:;
+}
+.ud{
+    font-size:4rem;
+    color:darkred;
+    font-weight: 900;
+    text-align: center;
+}
+Speise p {
+  text-align: center;
+  font-size: 1.2rem;
+    margin:1rem;
+}
+.Speisesorte {
+   display: grid;
+    grid-gap:20px;
+/*    grid-template-rows: 1fr 1fr 1fr;*/
+/*    grid-template-columns: 1fr 1fr 1fr;*/
+    grid-template-columns: repeat(auto-fit, minmax(460px, 1fr));
+    margin:1rem;
+    padding: 
+}
+
+h3 {
+  margin-top: 2rem;
+    font-size: 1.5rem;
+    text-align: center;
+  line-height: 2.2rem;
+  padding: 1rem;
+  /*    margin-bottom: 0.2rem*/
+}
+
+box {
+/*  width: 48%;*/
+/*  min-width: 20%;*/
+/*  height: 80vh;*/
+  padding: 4.5% 20% 7% 4.5%;
+  margin: 5%;
+  box-shadow: 1px 1px 2px #53412e;
+}
+box img{
+  width:100%;
+  height:50vh;
+  object-fit:cover;
+}
+.boxtext {
+  font-size: 1rem;
+    line-height: 1.8;
+  font-weight: 400;
+  text-align: left;
+  margin: 0 2rem 0 2rem;
+}
+.Palatschinken {
+/*        background-color: yellow;*/
+  padding: 0 0 7% 0;
+  /*  width: 40%;*/
+    margin: 2% auto 0 auto;
+}
+
+.Nockern {
+/*        background-color: lightcyan;*/
+   padding: 0 0 7% 0;
+  /*  width: 40%;*/
+    margin: 2% auto 0 auto;
+}
+
+.Kaiser {
+/*        background-color: lightblue;*/
+  padding: 0 0 7% 0;
+  /*  width: 40%;*/
+    margin: 2% auto 0 auto;
+}
+
+.Strudel {
+/*        background-color: lightgreen;*/
+  padding: 0 0 7% 0;
+  /*  width: 40%;*/
+    margin: 2% auto 0 auto;
+}
+
+.Broetchen {
+/*   background-color: yellow;*/
+  padding: 0 0 7% 0;
+  /*  width: 40%;*/
+    margin: 2% auto 0 auto;
+}
+
+.Brot {
+/*        background-color: pink;*/
+  padding: 0 0 7% 0;
+  /*  width: 40%;*/
+    margin: 2% auto 0 auto;
+}
+
+.close {
+  text-align: center;
+  font-weight: 500;
+  font-size: 1.3rem;
+}
+
+div.sns {
+  width: 25%;
+  margin: 5px auto;
+}
+
+.sns ul {
+  display: flex;
+  justify-content: space-between;
+  font-size: 2.375rem;
+  margin: 6rem auto;
+}
+
+.sns ul li a:hover {
+  opacity: 0.5;
+}
+a{
+  text-decoration: underline;
+}
+a:hover {
+  color: #fff; /*マウスオーバーした時の文字色*/
+background: linear-gradient(to bottom,#53412e); /*マウスオーバーした時のグラデーション*/
+background: -webkit-linear-gradient(top,#53412e); /*マウスオーバーした時のベンダープレフィックス付き*/
+}
+
+footer {
+/*       margin-bottom: 3vh;*/
+    font-family: Trebuchet MS;
+    color: #53412e;
+    text-align: center;
+    font-weight: 800;
+  line-height: 1.5rem;
+  font-size: 1.2rem; 
+}
+.footer-bar {
+    width:100%;
+    margin-top:2rem;
+    text-align: center;
+}

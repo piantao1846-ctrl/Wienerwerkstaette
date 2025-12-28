@@ -1,0 +1,196 @@
+@charset "utf-8";
+/*@rest*/
+* {
+  margin: 0;
+  padding: 0;
+}
+img {
+  max-width: 100%;
+  vertical-align: middle;
+  align-content: center;
+}
+a {
+  color: #53412e;
+  text-decoration: none;
+  transition: 0.5s;
+}
+ul,ol {
+  list-style: none;
+}
+body {
+    display: block;
+  font-family:'Trebuchet MS''Noto Sans JP';
+  color: #53412e;
+  font-size: 1.2rem;
+  background-color: #d1b65a;
+    background-image: url("https://www.transparenttextures.com/patterns/fresh-snow.png");
+   line-height: 2.7rem;
+    margin:0;
+    padding:0;
+}
+/*slideshow*/
+.bx-controls{
+    display: none;
+}
+.bx-wrapper {
+  margin: 0 !important;
+  -moz-box-shadow: none !important;
+  -webkit-box-shadow: none !important;
+  box-shadow: none !important;
+  border: none !important;
+  background: none !important;
+}
+.bxslider img{
+  width: 100% !important;
+  height: auto !important;
+}
+/*end slideshow*/
+.gNav {
+  position: sticky;
+  top: 0;
+  z-index: 90;
+    overflow: hidden;
+}
+.gNav ul {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 0.8rem;
+}
+.gNav ul a {
+  width: 100%;
+  background-color: #53412e;
+  opacity: 0.9;
+    font-family: Trebuchet MS;
+  font-size: 1.7vw;
+  font-weight: 400;
+  color: #fff;
+  padding: 8px 5.99vw;
+  text-decoration: none;
+ overflow: hidden;
+}
+
+.gNav ul a:hover {
+  background-color: #39465d;
+  opacity: 0.8;
+  color: #fff;
+  font-weight: 800;
+}
+.gNav ul li a span.en {
+    display: none;
+}
+.gNav ul li a:hover span.en {
+    display: inline;
+}
+.gNav ul li a:hover span.de {
+    display: none;
+}
+.WEIN {
+  margin: 0 auto;
+  font-size: 1.2rem;
+  text-align: left;
+  font-weight: bold;
+  color: #53412e;
+    padding:1.5rem;
+}
+h2 {
+  width:9rem;
+    font-size: 1.5rem;
+     margin: 2rem auto;
+    font-family: Trebuchet MS;
+  text-align: center;
+    border-left: 0.7em solid #39465d;
+    border-right: 0.7em solid #39465d;      
+    border-radius:;
+}
+.ud{
+    font-size:4rem;
+    color:darkred;
+    font-weight: 900;
+    text-align: center;
+}
+p{
+  text-align: left;
+  font-size: 1.3rem;
+    margin:2rem;
+}
+.Weinsorte{
+  display: grid;
+    grid-gap:20px;
+/*    grid-template-rows: 1fr 1fr 1fr;*/
+/*    grid-template-columns: 1fr 1fr;*/
+    grid-template-columns: repeat(auto-fit, minmax(600px, 1fr));
+    margin:1rem;
+}
+h3{
+  text-align: center;
+  line-height: 2.2rem;
+    margin-bottom: 0.5rem
+}
+discription{
+  font-size: 1.2rem;
+    margin:auto;
+}
+.liter {
+/*      background-color: yellow;*/
+      padding: 4.5% 4.5% 7% 4.5%;
+/*  width: 40%;*/
+/*  margin: 0px auto 1% auto;*/
+    }
+.Weissb {
+/*      background-color: lightcyan;*/
+      padding: 4.5% 4.5% 7% 4.5%;
+/*  width: 40%;*/
+/*  margin: 0px auto 1% auto;*/
+    }
+.Rosa {
+/*      background-color: lightblue;*/
+      padding: 4.5% 4.5% 7% 4.5%;
+/*  width: 40%;*/
+/*  margin: 0px auto 1% auto;*/
+    }
+.Spaetlese {
+/*      background-color: lightgreen;*/
+      padding: 4.5% 4.5% 7% 4.5%;
+/*  width: 40%;*/
+/*  margin: 0px auto 1% auto;*/
+  }
+box{
+  box-shadow: 1px 1px 2px #53412e;
+/*  box-sizing: border-box;*/
+  }
+}
+.close{
+  text-align: center;
+    font-size: 1.2rem;
+}
+div.sns {
+  width: 25%;
+  margin: 5px auto;
+}
+
+.sns ul {
+  display: flex;
+  justify-content: space-between;
+  font-size: 2.375rem;
+  margin: 6rem auto;
+}
+.sns ul li a:hover {
+  opacity: 0.5;
+}
+a {
+}
+
+footer {
+/*       margin-bottom: 3vh;*/
+    font-family: Trebuchet MS;
+    color: #53412e;
+    text-align: center;
+    font-weight: 800;
+  line-height: 1.5rem;
+  font-size: 1.2rem; 
+}
+.footer-bar {
+    width:100%;
+    margin-top:2rem;
+    text-align: center;
+}

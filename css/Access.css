@@ -1,0 +1,314 @@
+@charset "utf-8";
+
+/*@rest*/
+* {
+  margin: 0;
+  padding: 0;
+}
+
+img {
+  max-width: 100%;
+  vertical-align: middle;
+  align-content: center;
+}
+
+a {
+  color: #5c3919;
+  text-decoration: none;
+  transition: 0.5s;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+body {
+    display: block;
+  font-family:'Trebuchet MS''Noto Sans JP';
+  color: #53412e;
+  font-size: 1.2rem;
+  background-color: #d1b65a;
+    background-image: url("https://www.transparenttextures.com/patterns/fresh-snow.png");
+   line-height: 2.7rem;
+    margin:0;
+    padding:0;
+}
+.all{
+    overflow: hidden;
+}
+/*slideshow*/
+.bx-controls{
+    display: none;
+}
+.bx-wrapper {
+  margin: 0 !important;
+  -moz-box-shadow: none !important;
+  -webkit-box-shadow: none !important;
+  box-shadow: none !important;
+  border: none !important;
+  background: none !important;
+}
+.bxslider img{
+  width: 100% !important;
+  height: auto !important;
+/*    margin-bottom: 3rem;*/
+}
+/*end slideshow*/
+.gNav {
+  position: sticky;!important;
+  top: 0;
+  z-index: 90;
+    overflow: hidden;
+}
+.gNav ul {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 0.8rem;
+}
+.gNav ul a {
+  width: 100%;
+  background-color: rgb(83, 65, 46);
+  opacity: 0.9;
+    font-family: Trebuchet MS;
+  font-size: 1.7vw;
+  font-weight: 400;
+  color: #fff;
+  padding: 8px 5.99vw;
+  text-decoration: none;
+ overflow: hidden;
+}
+
+.gNav ul a:hover {
+  background-color: #39465d;
+  opacity: 0.8;
+  color: #fff;
+  font-weight: 800;
+}
+.gNav ul li a span.en {
+    display: none;
+}
+.gNav ul li a:hover span.en {
+    display: inline;
+}
+.gNav ul li a:hover span.de {
+    display: none;
+}
+h2 {
+    width:9rem;
+    font-size: 1.5rem;
+     margin: 2rem auto;
+    font-family: Trebuchet MS;
+  text-align: center;
+    border-left: 0.7em solid #39465d;
+    border-right: 0.7em solid #39465d;      
+    border-radius:;
+}
+
+.wien{
+    font-weight: 500;
+  font-size: 1.2rem;
+  text-align: left;
+    padding-bottom: 0;
+    margin-bottom: 0;
+}
+h1{
+    font-family: Trebuchet MS;
+    font-size: 10vw;
+    text-align: right;
+    opacity: 0.4;
+/*    padding-top: 3rem;*/
+    margin-bottom: 1rem;
+    margin-bottom: 3rem;
+}
+.MAP {
+   display: grid;
+/*    margin:1rem;*/
+    grid-gap: 2rem;
+    grid-template-rows: 1fr 1fr 1fr;
+/*    grid-template-columns: 1fr 1fr 1fr 1fr;*/
+    grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr));
+    width: cover;
+        margin: 1rem 2rem 3rem 2rem;
+    overflow: hidden;
+    align-content: space-between;
+    position:relative;
+       
+}
+.wrap{
+    margin-bottom: 0;
+/*    text-align: justify;*/
+    padding:0;
+    position:relative;  
+}
+.wrap p{
+    position: absolute;
+    padding:0.5rem 0 0 0;
+    font-size: 1rem;
+        line-height:1.2;
+    text-align:justify;
+}
+.wrap a{
+    position:absolute;   
+}
+
+img{
+    box-shadow: 1px 1px 2px rgba(83, 65, 46, 0.72);
+    width:100%;
+}
+#brau{
+    grid-column: 1/span1;
+    grid-row: 3/span1;
+    width:18rem;
+    height:19.7rem;
+/*    box-shadow: 1px 1px 2px rgba(83, 65, 46, 0.72);*/
+/*    padding:0;*/
+    padding-bottom: 1rem;
+}
+#oldmap{
+    grid-column: 2/span2;
+    grid-row: 1/span4;
+    padding:0 1rem ;
+    width:37rem;
+/*    height: 100vh;*/
+    overflow: hidden;
+}
+#central{
+   grid-column: 1/span1;
+    grid-row: 1/span1;
+    width:18rem;
+    height:19.7rem;
+/*    box-shadow: 1px 1px 2px rgba(83, 65, 46, 0.72);*/
+    padding-bottom: 1rem;
+}
+#hawelka{
+     grid-column: 1/span1;
+    grid-row: 2/span1;
+    width:18rem;
+    height:19.7rem;
+/*    box-shadow: 1px 1px 2px rgba(83, 65, 46, 0.72);*/
+    padding-bottom: 1rem;
+   
+}
+#westend{
+     grid-column: 2/span1;
+    grid-row: 3/span1;
+   width:18rem;
+    height:19.7rem;
+/*    box-shadow: 1px 1px 2px rgba(83, 65, 46, 0.72);*/
+    padding-bottom: 1rem;
+}
+#sperl{
+     grid-column: 3/span1;
+    grid-row: 3/span1;
+   width:18rem;
+    height:19.7rem;
+/*    box-shadow: 1px 1px 2px rgba(83, 65, 46, 0.72);*/
+    padding-bottom: 1rem;
+}
+#museum{
+    grid-column: 4/span1;
+    grid-row: 3/span1;
+ width:18rem;
+    height:19.7rem;
+/*    box-shadow: 1px 1px 2px rgba(83, 65, 46, 0.72);*/
+    padding-bottom: 1rem;
+}
+#prueckel{
+     grid-column: 4/span1;
+    grid-row: 2/span1;
+ padding: 0 0 1rem 0;
+   width:18rem;
+    height:19.7rem;
+/*    box-shadow: 1px 1px 2px rgba(83, 65, 46, 0.72);*/
+    padding-bottom: 1rem;
+}
+#diglas{
+     grid-column: 4/span1;
+    grid-row: 1/span1;
+  padding: 0 0 1rem 0;
+    width:18rem;
+    height:19.7rem;
+/*    box-shadow: 1px 1px 2px rgba(83, 65, 46, 0.72);*/
+    padding-bottom: 1rem;
+}
+span p{
+  height: auto;
+ padding: 4vw;
+ background-color: #d3c791;
+    background-image: url("https://www.transparenttextures.com/patterns/fresh-snow.png");
+     opacity:0.9;
+ margin: 0.5rem 5vw 5rem 5vw;
+ text-align:left;
+letter-spacing: 0.23rem;
+    font-size: 1.1rem;
+    font-family: serif;
+    font-weight: 800;
+        line-height: 2.4rem; 
+}
+.bookad{
+    font-weight: bold;
+    text-align: center;
+    line-height: 1.5rem;
+/*    padding-bottom: 0;*/
+/*    margin-bottom: 0;*/
+}
+.buy{
+    width:4rem;
+    text-align: center;
+    margin: 1rem;
+}
+.inside{
+/*    display: none;*/
+}
+.description{
+/*    display:none;*/
+}
+#lightbox .lb-container { 
+    height: 100vh;
+}
+.gift {
+  position:relative;
+  font-size: 1.2rem;
+  text-align: center;
+ color: #53412e;
+     margin: 3rem auto;
+}
+
+.sns {
+  padding: 3rem;
+  text-align: center;
+  font-size: 4rem;
+}
+p {
+  padding-left: 4rem;
+  padding-right: 4rem;
+  padding-bottom: 4rem;
+}
+div.sns {
+  width: 25%;
+  margin: 5px auto;
+}
+.sns ul {
+  display: flex;
+  justify-content: space-between;
+  font-size: 2.375rem;
+}
+.sns ul li a:hover {
+  opacity: 0.5;
+}
+footer {
+/*       margin-bottom: 3vh;*/
+    font-family: Trebuchet MS;
+    color: #53412e;
+    text-align: center;
+    font-weight: 800;
+  line-height: 1.5rem;
+  font-size: 1.2rem; 
+}
+.footer-bar {
+    width:100%;
+    margin-top:2rem;
+    text-align: center;
+    margin-bottom: 0;
+}

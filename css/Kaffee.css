@@ -1,0 +1,246 @@
+@charset "utf-8";
+/*reset*/
+* {
+ margin: 0;
+ padding: 0;
+}
+.cf:after{
+    content: "";
+    display: block;
+    clear: both;
+}
+img {
+  max-width: 100%;
+  vertical-align: middle;
+  align-content: center;
+    height: auto;
+}
+a {
+  color: #53412e;
+  text-decoration: none;
+  transition: 0.5s;
+}
+ul,ol {
+  list-style: none;
+}
+body {
+ width:100%;
+    display: block;
+  font-family:'Trebuchet MS''Noto Sans JP';
+  color: #53412e;
+  font-size: 1.2rem;
+background-color: #d1b65a;
+background-image: url("https://www.transparenttextures.com/patterns/fresh-snow.png");
+   line-height: 2.7rem;
+    margin:0;
+    padding:0;
+}
+/*slideshow*/
+.bx-controls{
+    display: none;
+}
+.bx-wrapper {
+  margin: 0 !important;
+  -moz-box-shadow: none !important;
+  -webkit-box-shadow: none !important;
+  box-shadow: none !important;
+  border: none !important;
+  background: none !important;
+}
+.bxslider img{
+  width: 100% !important;
+  height: auto !important;
+}
+/*end slideshow*/
+.gNav {
+  position: sticky;
+  top: 0;
+  z-index: 90;
+    overflow: hidden;
+}
+.gNav ul {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 0.8rem;
+}
+.gNav ul a {
+  width: 100%;
+  background-color: #53412e;
+  opacity: 0.9;
+    font-family: Trebuchet MS;
+  font-size: 1.7vw;
+  font-weight: 400;
+  color: #fff;
+  padding: 8px 5.99vw;
+  text-decoration: none;
+ overflow: hidden;
+}
+
+.gNav ul a:hover {
+  background-color: #39465d;
+  opacity: 0.8;
+  color: #fff;
+  font-weight: 800;
+}
+.gNav ul li a span.en {
+    display: none;
+}
+.gNav ul li a:hover span.en {
+    display: inline;
+}
+.gNav ul li a:hover span.de {
+    display: none;
+}
+.Kaffee {
+      font-family: Trebuchet MS;
+    font-size: 1vw;
+  text-align: center;
+  font-weight: 400;
+  color: #53412e;
+    padding:1.5rem;
+}
+h2 {
+  width:8rem;
+    font-size: 1.5rem;
+     margin: 2rem auto;
+    font-family: Trebuchet MS;
+  text-align: center;
+    border-left: 0.7em solid #39465d;
+    border-right: 0.7em solid #39465d;      
+    border-radius:;
+}
+p{
+  text-align: center;
+  font-size: 1.2rem;
+    margin:1rem auto 1rem;
+}
+.Kaffeesorte{
+  display: grid;
+    grid-gap: 6px;
+/*    grid-template-rows: 1fr 1fr 1fr;*/
+/*    grid-template-columns: 1fr 1fr 1fr;*/
+    grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+}
+box{
+
+/*  min-width:300px;*/
+/*  height:85vh;*/
+/*  padding-top: 0;*/
+box-shadow: 1px 1px 2px rgba(83, 65, 46, 0.72);
+    text-align: center;
+    font-size: 1.1rem;
+    line-height: 2rem;
+/*    padding: 2% 2% 7% 2%;*/
+  }
+.boxtext{
+  text-align: left;
+  font-size: 1rem;
+  line-height: 1.8rem;
+    margin:0rem;
+}
+h3{
+    margin-top: 1.1rem;
+    margin-bottom: 0.9rem;
+}
+strong{
+   font-family: Trebuchet MS;
+    text-align: center;
+  line-height: 2.2rem;
+  padding:1rem;
+/*    margin-bottom: 0.2rem*/
+}
+.Schwarz {
+/*      background-color: yellow;*/
+      padding: 2% 10% 4% 10%;
+/*  width: 40%;*/
+  margin: 0px auto 1.2% auto;
+    }
+.Brauner {
+/*      background-color: lightcyan;*/
+      padding: 2% 10% 4% 10%;
+/*  width: 40%;*/
+  margin: 0px auto 1.2% auto;
+    }
+.Melange {
+/*      background-color: lightblue;*/
+       padding: 2% 10% 4% 10%;
+/*  width: 40%;*/
+  margin: 0px auto 1.2% auto;
+    }
+.Franziskaner {
+/*      background-color: lightgreen;*/
+      padding: 2% 10% 4% 10%;
+/*  width: 40%;*/
+  margin: 0px auto 1.2% auto;
+  }
+.Verkehrt {
+/*      background-color: lightgreen;*/
+      padding: 2% 10% 4% 10%;
+/*  width: 40%;*/
+  margin: 0px auto 1.2% auto;
+  }
+.Einspänner {
+/* background-color: yellow;*/
+     padding: 2% 10% 4% 10%;
+/*  width: 40%;*/
+  margin: 0px auto 1.2% auto;
+  }
+.Fiaker {
+/*      background-color: pink;*/
+     padding: 2% 10% 4% 10%;
+/*  width: 40%;*/
+  margin: 0px auto 1.2% auto;
+  }
+.MariaTheresia {
+/*      background-color: pink;*/
+      padding: 2% 10% 4% 10%;
+/*  width: 40%;*/
+  margin: 0px auto 1.2% auto;
+  }
+.Sobieski {
+/*      background-color: pink;*/
+      padding: 2% 10% 4% 10%;
+/*  width: 40%;*/
+  margin: 0px auto 1.2% auto;
+  }
+.close{
+  font-family:Trebuchet MS;!important;
+    text-align: center;
+    font-weight: 500;
+  font-size: 1.3rem;
+    margin-top: 3rem;
+}
+div.sns {
+  width: 25%;
+  margin: 5px auto;
+}
+
+.sns ul {
+  display: flex;
+  justify-content: space-between;
+  font-size: 2.375rem;
+  margin: 3.5rem auto;
+}
+.sns ul li a:hover {
+  opacity: 0.5;
+}
+a {
+}
+
+footer {
+/*       margin-bottom: 3vh;*/
+    font-family: Trebuchet MS;
+    color: #53412e;
+    text-align: center;
+    font-weight: 800;
+  line-height: 1.5rem;
+  font-size: 1.2rem; 
+}
+.footer-bar {
+/*    object-fit:cover;*/
+    width:100%;
+    margin-top:2rem;
+/*    text-align: center;*/
+}
+
+    
